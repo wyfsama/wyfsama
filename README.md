@@ -1,31 +1,17 @@
-![](https://github.com/KieSun/KieSun/blob/master/header_.png)
+### 你好，我是 liqu3ur 👋
 
-### Hi there 👋
+**全栈工程师**，做过 ERP、物流等企业业务系统，目前从事网络安全方向。主要技术方向是前后端开发和 AI Agent。
 
-<!--
-**wyfsama/wyfsama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 技术栈：Vue 3、TypeScript、Vite、Electron、Astro、React、Tailwind CSS
+- 🧩 后端：Node.js、Java、Python
+- 🤖 关注方向：AI Agent、AI 辅助开发与自动化
+- 📫 博客：[wyfsama.github.io](https://wyfsama.github.io/)
 
-Here are some ideas to get you started:
+### 代表项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-- 🔭 I’m currently working on Earth
-- 🌱 I’m currently learning go/rust/ts
-- 💬 Ask me about frontend
-- 📫 How to reach me: right here
-- ⚡ Fun fact: dont know closure
-
-### Who i am?
-一个兴趣使然的Coder
-
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=wyfsama&theme=tokyonight)](https://github.com/wyfsama/github-readme-stats)
-
-
+| 项目 | 说明 | 在线演示 |
+| --- | --- | --- |
+| [wx-article-agent](https://github.com/wyfsama/wx-article-agent) | 公众号文章 AI Agent 浏览器插件：自动读取文章，通过大模型工具调用生成摘要、核心要点、备选标题和标签 | - |
+| [To-Do](https://github.com/wyfsama/To-Do) | Electron + Vue 3 + TypeScript 开发的桌面待办应用，仿 Microsoft To Do，支持亮暗主题、任务分类、搜索和本地持久化 | - |
+| [my-blog](https://github.com/wyfsama/my-blog) | 基于 Astro + React + Tailwind CSS 的个人博客 | [访问](https://my-blog-phi-eight-83.vercel.app) |
+| [anmo-pc](https://github.com/wyfsama/anmo-pc) | 基于 Vue 的后台管理系统 | [访问](https://anmo-pc.vercel.app) |
