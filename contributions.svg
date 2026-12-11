@@ -1,0 +1,106 @@
+<svg width="480" height="189" viewBox="0 0 480 189" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-Source Contributions: 1 merged pull requests across 1 repositories" class="oss-card-ci1kzofsc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Open-Source Contributions</title>
+  <desc>1 merged pull request across 1 repository, OSS score 30</desc>
+  <style>
+    .oss-card-ci1kzofsc .bg-start { stop-color: #e8f4fc; }
+    .oss-card-ci1kzofsc .bg-end { stop-color: #f0e6fa; }
+    .oss-card-ci1kzofsc .card-bg { fill: #1e2130; }
+    .oss-card-ci1kzofsc .card-border { stroke: #2a2f45; }
+    .oss-card-ci1kzofsc .icon-bg { fill: #2d3348; }
+    .oss-card-ci1kzofsc .title-text { fill: #1a1a2e; }
+    .oss-card-ci1kzofsc .subtitle-text { fill: #22c55e; }
+    .oss-card-ci1kzofsc .subtitle-icon { fill: #22c55e; }
+    .oss-card-ci1kzofsc .card-title { fill: #ffffff; }
+    .oss-card-ci1kzofsc .pr-number { fill: #60a5fa; }
+    .oss-card-ci1kzofsc .card-text { fill: #a0a3b1; }
+    .oss-card-ci1kzofsc .badge-bg { fill: #22c55e; }
+    .oss-card-ci1kzofsc .badge-text { fill: #ffffff; }
+    .oss-card-ci1kzofsc .date-icon { fill: #22c55e; }
+    .oss-card-ci1kzofsc .date-text { fill: #6b7280; }
+    @media (prefers-color-scheme: dark) {
+    .oss-card-ci1kzofsc .bg-start { stop-color: #1a1b26; }
+    .oss-card-ci1kzofsc .bg-end { stop-color: #24283b; }
+    .oss-card-ci1kzofsc .card-bg { fill: #2d3348; }
+    .oss-card-ci1kzofsc .card-border { stroke: #414868; }
+    .oss-card-ci1kzofsc .icon-bg { fill: #414868; }
+    .oss-card-ci1kzofsc .title-text { fill: #c0caf5; }
+    .oss-card-ci1kzofsc .subtitle-text { fill: #9ece6a; }
+    .oss-card-ci1kzofsc .subtitle-icon { fill: #9ece6a; }
+    .oss-card-ci1kzofsc .card-title { fill: #c0caf5; }
+    .oss-card-ci1kzofsc .pr-number { fill: #7aa2f7; }
+    .oss-card-ci1kzofsc .card-text { fill: #565f89; }
+    .oss-card-ci1kzofsc .badge-bg { fill: #9ece6a; }
+    .oss-card-ci1kzofsc .badge-text { fill: #1a1b26; }
+    .oss-card-ci1kzofsc .date-icon { fill: #9ece6a; }
+    .oss-card-ci1kzofsc .date-text { fill: #565f89; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bgGrad-ci1kzofsc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="bg-start"/>
+      <stop offset="100%" class="bg-end"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="189" fill="url(#bgGrad-ci1kzofsc)" rx="16"/>
+  <g transform="translate(18, 23)">
+    <text class="title-text" font-size="18" font-weight="700">
+      Open-Source Contributions
+    </text>
+    <g transform="translate(0, 26)">
+      <svg width="16" height="16" viewBox="0 0 20 20"><g class="subtitle-icon"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></g></svg>
+      <text class="subtitle-text" x="20" y="12" font-size="12" font-weight="600">
+        1 PR Merged · 1 Repo
+      </text>
+    </g>
+    <g transform="translate(364, 5)">
+      <rect class="badge-bg" width="80" height="24" rx="12"/>
+      <text class="badge-text" x="40" y="16" font-size="11" font-weight="800" text-anchor="middle">
+        Score: 30
+      </text>
+    </g>
+  </g>
+  <g transform="translate(18, 76)" class="card card-0">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-ci1kzofsc-0">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAIAAAADnC86AAACzUlEQVR4nOyV3UusVRSHn3dex49m/ChH/IgRlEQGpVJD+yCkiSxtLsorSYX6C5wuTIKwMfrwWkLowhK7KiTIMj8IBKNoJAnMTNSYEDSaCs45Hs6oM3oOa2ZvPIcZYRyPeA68a83Fs9ba7/zevffa+7VxSWYJW8KWsCV8/wmbGtKzYgdvPMXDRaz/o1MZWpaGNMxm8GkvdRUSFOUx/rMuXPRSdzcrVcDvpcSp+GKXutjBaBc5dhVmZ4nw/B8qbPPwcRetNSxucRBTybsjHPDR4Bb44hdcDpy51JYSDLFzldJ8Pn+dskKqXFL6fl0/c/6lbnTT+bhAeI+P5vhwVtgweNeHaePtl3DkqJGdDTS6FZ93xqbBJ69Rki88+A2/7bL5L09U4n4Il5NHXHTUYxhEDrGbAvUVfLnMTf145jPubsZTLrAU4usVlRyaJnok1B5XBfq/YukvyXjK6W5WwzIXdjnwPy8QOyIwrbPw53989pMO4IdNZtcIfEvsSEK/Vzb7XMJvtVGQKzQRZCOss3Gf/FXBYYz3vhPaCDMRFCjIY+BFVc1EuKmSVxM9dY2RBZ3V5vcqGPuR0P+KRxYI7wm98hhNlSp5NmHTIOBT+zc8z/UDXYj709W01wnsXGF0UWeRYcNzqucDPkxDF9IX7mnBUyYQDDGleyrhdpPAy+qdPpghEtWFuE+tyPmWLiujp0Vn0xR2OemLr2T0zp5KeP8LVJcILG6eXF63W0D3fJ9XjtwZPhIDuqeWt3E/KD8JoDCPjjqeqxWOHDKk3+mZ6pPbNOHL2zxZJX8y0CYnLclS7UFuFivvYDt9FxKn681JZn6XoLWGsV5dSLLjYx59n/1YGku9H2N1VwepbO1veseVarbJYIcupLLV3WTVU2YMPGDn2RpykjYiEmUrfHJ4QL4QLVU6SLKDmNwtN6KpapfktjTGWMKWsCVsCd9bwrcGAOqPssu2FhSpAAAAAElFTkSuQmCC" x="0" y="0" width="28" height="28" clip-path="url(#circleView-ci1kzofsc-0)"/>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      nuxt/nuxt
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #37492
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      fix(vite): only enable dev C...
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Dec 11, 2026
+      </text>
+    </g>
+  </g>
+</svg>
