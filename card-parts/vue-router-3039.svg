@@ -1,0 +1,89 @@
+<svg overflow="hidden" width="240" height="119" viewBox="240 177 240 119" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="vuejs/router #3039: merged pull request" class="oss-card-cc91fa5cn" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Vue Router #3039</title>
+  <desc>Fixed Volar plugin compatibility with vue-tsc. Merged December 17, 2026 and released in Vue Router 5.7.3.</desc>
+  <style>
+    .oss-card-cc91fa5cn .bg-start { stop-color: #e8f4fc; }
+    .oss-card-cc91fa5cn .bg-end { stop-color: #f0e6fa; }
+    .oss-card-cc91fa5cn .card-bg { fill: #1e2130; }
+    .oss-card-cc91fa5cn .card-border { stroke: #2a2f45; }
+    .oss-card-cc91fa5cn .icon-bg { fill: #2d3348; }
+    .oss-card-cc91fa5cn .title-text { fill: #1a1a2e; }
+    .oss-card-cc91fa5cn .subtitle-text { fill: #22c55e; }
+    .oss-card-cc91fa5cn .subtitle-icon { fill: #22c55e; }
+    .oss-card-cc91fa5cn .card-title { fill: #ffffff; }
+    .oss-card-cc91fa5cn .pr-number { fill: #60a5fa; }
+    .oss-card-cc91fa5cn .card-text { fill: #a0a3b1; }
+    .oss-card-cc91fa5cn .badge-bg { fill: #22c55e; }
+    .oss-card-cc91fa5cn .badge-text { fill: #ffffff; }
+    .oss-card-cc91fa5cn .date-icon { fill: #22c55e; }
+    .oss-card-cc91fa5cn .date-text { fill: #6b7280; }
+    @media (prefers-color-scheme: dark) {
+    .oss-card-cc91fa5cn .bg-start { stop-color: #1a1b26; }
+    .oss-card-cc91fa5cn .bg-end { stop-color: #24283b; }
+    .oss-card-cc91fa5cn .card-bg { fill: #2d3348; }
+    .oss-card-cc91fa5cn .card-border { stroke: #414868; }
+    .oss-card-cc91fa5cn .icon-bg { fill: #414868; }
+    .oss-card-cc91fa5cn .title-text { fill: #c0caf5; }
+    .oss-card-cc91fa5cn .subtitle-text { fill: #9ece6a; }
+    .oss-card-cc91fa5cn .subtitle-icon { fill: #9ece6a; }
+    .oss-card-cc91fa5cn .card-title { fill: #c0caf5; }
+    .oss-card-cc91fa5cn .pr-number { fill: #7aa2f7; }
+    .oss-card-cc91fa5cn .card-text { fill: #565f89; }
+    .oss-card-cc91fa5cn .badge-bg { fill: #9ece6a; }
+    .oss-card-cc91fa5cn .badge-text { fill: #1a1b26; }
+    .oss-card-cc91fa5cn .date-icon { fill: #9ece6a; }
+    .oss-card-cc91fa5cn .date-text { fill: #565f89; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bgGrad-cc91fa5cn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="bg-start"/>
+      <stop offset="100%" class="bg-end"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="296" fill="url(#bgGrad-cc91fa5cn)" rx="16"/>
+  <g transform="translate(246, 183)" class="card card-3">
+    <rect class="card-bg" width="216" height="95" rx="12"/>
+    <rect class="card-border" width="216" height="95" rx="12" fill="none" stroke-width="1"/>
+
+    <!-- Repo Icon -->
+    <g transform="translate(14, 14)">
+      <defs>
+        <clipPath id="circleView-cc91fa5cn-3">
+          <circle cx="14" cy="14" r="14"/>
+        </clipPath>
+      </defs>
+      <circle class="icon-bg" cx="14" cy="14" r="14"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAADYklEQVR4nOyYXUi7VRzHz3netvnf5v7T6b/laL7kpmVIi4Q0JV9WIORFeaVEBImUkEXSG9hN1FWiF0JWNwVJFFJRQVBkV0GUQYEUSEj4ghaZmWZN5+L74Ncen12kblMvnu/3HDif3/mdsy/b1Ae1TCYjLrMULpyATkAnoBOwMAE1Luxa39289sHS3DCZ2pv7XWR2D4hCSJF5oLf7Rb/3yp8swVvbO7433/34WZERkjXpUYSeuEo8Uk8kMV7uCayRTxQQB77b+Dnxwx+rnazBqeVNkZr9lWj6772UfHKg/2ky/Or0e8+98/6nT5Fh466QMIIBoum64vBnA7Uda2f6iIfid+Md3CfD+s3FQpYaRNMzH34+/NPSSjUZa9TIMM7grE37h68hzhSwLnD9fDLc8AoZlooUrrYQ0XQ6nXaNTb31Mhlr1MiwqzVknrUKd+M1yKcOiPHwje3Pe1T9NzKsVRQJtcZLNP31t/M9X3w114WJNeswerVIEdE07sTd5FP/kNAlbt9GX1XL6OsLs5Oswa47S8VfiztCpP972Jh47e1xro+kSrPXrv6qllHcTT7zO4hxf7RpKuy5+j0ZVvy60BPHv/Arq7/UY5Jh9KDXKtx1X7RpipxzQEPR0oOxjqwvs3FbUEivSswS9tBjF+7CneScA2K0lMdnE8HKGTIsdUUYzdkfH4U99FiFO3AXOW8B8XE9Eu8aUaWyS4a1mE8o17mJR0INe1bh7KN1yRFy3gNW+soW740kxsiwlNm/dmDUsGcVzka9oUVy3gNiPFjT+pJf9yyTYbXcLbR6P9Fco2YVzuAsuWABfbpn56GatmN/1jCMO0qEMBRzmmubcQZnyQULiO9dd+TW6Spv2ZdkWLmiCeP2oDmxtgq9OEMueEBVKpmhePIxIYTlsUYIvTFgTvKhDtCLMywUPCBGY0n0m9ay+BtkWKrSnFahB73kcwuIMRjrfMZQtC2yXdhDD/ncA14rCqz33tD0Atku7KGHfO4BMfqqmydKXb4FMoUa9sgXFtCtGqmB2vYnyBRq2CNfWECMznDDRzcFKj4hY40a+cIDYgzFk49LIfcwsWY9V2kn7PtfxYrDP94TvmWSa9Zzlcznv982/tk2n2CDLu8ma5cqYCGs5Pk+J6AT0AnoBLQF/HcAHsjYrtaKKtwAAAAASUVORK5CYII=" x="0" y="0" width="28" height="28" clip-path="url(#circleView-cc91fa5cn-3)"/>
+    </g>
+
+    <!-- Repo Name & PR Number -->
+    <text class="card-title" x="50" y="22" font-size="12" font-weight="600">
+      vuejs/router
+    </text>
+    <text class="pr-number" x="50" y="38" font-size="11" font-weight="500">
+      #3039
+    </text>
+
+    <!-- PR Title -->
+    <text class="card-text" x="50" y="52" font-size="10">
+      Fix Volar AST compatibility
+    </text>
+
+    <!-- Contribution Type Badge -->
+    <g transform="translate(14, 70)">
+      <rect class="badge-bg" width="65" height="18" rx="4"/>
+      <text class="badge-text" x="32.5" y="13" font-size="9" font-weight="700" text-anchor="middle">
+        Merged
+      </text>
+    </g>
+
+    <!-- Date -->
+    <g transform="translate(85, 70)">
+      <svg width="12" height="12" viewBox="0 0 20 20"><g class="date-icon"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></g></svg>
+      <text class="date-text" x="16" y="10" font-size="9">
+        Dec 17, 2026
+      </text>
+    </g>
+  </g>
+</svg>
