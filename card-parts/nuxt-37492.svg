@@ -41,7 +41,7 @@
       <stop offset="100%" class="bg-end"/>
     </linearGradient>
   </defs>
-  <rect width="480" height="296" fill="url(#bgGrad-cc91fa5cn)" rx="16"/>
+  <rect width="480" height="296" fill="url(#bgGrad-cc91fa5cn)" rx="0"/>
   <g transform="translate(18, 23)">
     <text class="title-text" font-size="18" font-weight="700">
       Open-Source Contributions
