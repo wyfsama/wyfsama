@@ -13,7 +13,8 @@
   <a href="https://github.com/slidevjs/slidev/pull/2921">Slidev #2921</a> ·
   <a href="https://github.com/nuxt/nuxt/pull/37492">Nuxt #37492</a> ·
   <a href="https://github.com/vuejs/router/pull/3039">Vue Router #3039</a> ·
-  <a href="https://github.com/nuxt/nuxt/pull/37621">Nuxt #37621</a>
+  <a href="https://github.com/nuxt/nuxt/pull/37621">Nuxt #37621</a> ·
+  <a href="https://github.com/nuxt/nuxt/pull/37753">Nuxt #37753</a>
 </p>
 
 <p align="center">
