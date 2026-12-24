@@ -7,6 +7,15 @@
   </samp>
 </p>
 
-<div align="center"><img src="./card-parts/header.svg" width="480" height="76" align="absbottom" alt="Open-Source Contributions" /></div>
-<div align="center"><a href="https://github.com/slidevjs/slidev/pull/2922"><img src="./card-parts/slidev-2922.svg" width="240" height="101" align="absbottom" alt="slidevjs/slidev#2922" /></a><a href="https://github.com/slidevjs/slidev/pull/2921"><img src="./card-parts/slidev-2921.svg" width="240" height="101" align="absbottom" alt="slidevjs/slidev#2921" /></a></div>
-<div align="center"><a href="https://github.com/nuxt/nuxt/pull/37492"><img src="./card-parts/nuxt-37492.svg" width="240" height="119" align="absbottom" alt="nuxt/nuxt#37492" /></a><a href="https://github.com/vuejs/router/pull/3039"><img src="./card-parts/vue-router-3039.svg" width="240" height="119" align="absbottom" alt="vuejs/router#3039" /></a></div>
+<p align="center">
+  <strong>Selected contributions</strong>
+  <a href="https://github.com/slidevjs/slidev/pull/2922">Slidev #2922</a> ·
+  <a href="https://github.com/slidevjs/slidev/pull/2921">Slidev #2921</a> ·
+  <a href="https://github.com/nuxt/nuxt/pull/37492">Nuxt #37492</a> ·
+  <a href="https://github.com/vuejs/router/pull/3039">Vue Router #3039</a> ·
+  <a href="https://github.com/nuxt/nuxt/pull/37621">Nuxt #37621</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Awyfsama+is%3Apr+is%3Amerged+-user%3Awyfsama&type=pullrequests">Merged pull requests</a>
+</p>
